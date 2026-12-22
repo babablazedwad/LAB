@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <a id="top"></a>
+    <link rel ="stylesheet" href="style.css">
+    <title>Profile</title>
+<div id = 'top-part'>
+        <h1>Sajag K.C</h1>
+    <p>Computer Engineering student who loves building and designing websites</p>
+    <nav>
+        <a href="#About">About</a> 
+        <a href="#Education">Education</a> 
+        <a href="#Interests">Interests</a> 
+        <a href ="#Contact">Contact</a>
+    </nav>
+    </div>
+</head>
+
+<body>
+    <main>
+           
+        <section class="About">
+            <h2 id="About" >About</h2>
+            <img src = "CopiedIMG.avif" alt = "Profile Photo" height="150" width="150">
+                <article>
+                
+                    <p>Hello! I am a third-year Computer Engineering student who is passionate about technology, programming, and learning new things.</p>
+                    <p>I enjoy coding, exploring new technologies, and developing my problem-solving skills. Apart from academics, I love playing and watching football and cricket. I also enjoy trekking, travelling, and exploring new places.</p>
+                    <p>I believe in learning through experiences, improving myself, and taking on new challenges.</p>
+                    <p>Visit <a href="https://www.google.com" target="_blank" rel="noopener">Google</a> for further information.</p>
+                
+                </article>
+        </section>
+        
+        
+         <section class="Education">
+            <h2 id="Education">Education</h2>
+           <table border ="1">
+            <thead>
+            <tr>
+                <th>Level</th>
+                <th>Institution</th>
+                <th>Year</th>   
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Bachelor(Running)</td>
+                <td>ACEM</td>
+                <td>2024-Present</td>   
+            </tr>
+
+            <tr>
+                <td>+2 Science</td>
+                <td>KMC</td>
+                <td>2022-2024</td>   
+            </tr>
+            <tr>
+                <td>SEE</td>
+                <td>Malpi Int School</td>
+                <td>2022</td>   
+            </tr>
+            </tbody>
+           </table>
+        </section>
+
+       
+        <section class="Interests">
+             <h2 id = "Interests">Interests and Goals</h2>
+            <div class="Hobbies">
+            
+            <article>
+                <h3>Hobbies</h3>
+                <ul>
+                    <li>Playing and Watching football.</li>
+                    <li>Playing and Watching Cricket.</li>
+                    <li>Trekking and exploring new places.</li>
+                    <li>Coding and learning new technologies.</li>
+                </ul>
+            </article>
+            
+            <article>
+                <h3>Goals</h3>
+                <ol>
+                    <li>Improve my Python programming skills.</li>
+                    <li>Improve my database management skills using SQL.</li>
+                    <li>Build a simple website and work on practical coding projects.</li>
+                </ol>
+            </article>
+            </div>
+        </section>
+        
+        <section class ="Contact">
+            <h2 id="Contact">Contact</h2>
+            <form>
+
+                <label for="Name">Full Name:</label>
+                <input type="text" id ="Name" name = "Name" class ='input' required>
+            <br><br>
+
+                <label for="Email">Email:</label>
+                <input type="Email" id ="Email" class ='input' required>
+            <br><br>
+
+                <label for="phone">Phone (10 digits):</label>
+                <input type="tel" id ="phone" class ='input' pattern="[0-9]{10}" minlength="10" maxlength = "10" required>
+            <br><br>
+                <fieldset>
+                    <legend>Gender</legend>
+
+                    <input type = "radio" id="Male" name ="Gender">
+                    <label for="Male">Male</label>
+                    <input type = "radio" id="Female" name ="Gender">
+                    <label for="Female">Female</label>
+                    <input type = "radio" id="Others" name ="Gender">
+                    <label for="Others">Others</label>
+                </fieldset>
+            <br><br>
+
+                <label for="Program">Program:</label>
+                <select id ="Program" class='input'>
+                    <option value="">--Select--</option>
+                    <option value="computer">Computer Engineering</option>
+                    <option value="electronics">Electronics Engineering</option>
+                    <option value="civil">Civil Engineering</option>
+                </select>
+                <br><br>
+
+                <fieldset>
+                    <legend>Interests</legend>
+
+                    <input type="checkbox" id ="Web">
+                    <label for="Web">Web Development</label>
+                    <input type="checkbox" id ="AI">
+                    <label for="AI">AI</label>
+                    <input type="checkbox" id ="Net">
+                    <label for="Net">Networks</label>
+                </fieldset>
+                <br><br>
+
+                <label for="msg">Message:</label><br>
+                <textarea id="msg" rows="4" class ='input'></textarea>
+                <br><br>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy 2026 Sajag K.C | <a href="#top">Back to Top</a></p> 
+    </footer>
+</body>
+</html>

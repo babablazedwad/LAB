@@ -1,0 +1,131 @@
+/* Setup */
+*{
+    box-sizing : border-box;
+}
+
+/* Header Part */
+ #top-part{
+    background-color: #1f3a5f;
+    text-align: center;
+    color: white;
+    padding: 30px 20px;
+}
+#top-part h1{
+    color:white;
+}
+
+/* Body */
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:0;
+    background-color: #EEF2F7;
+}
+
+/* Color of Header */
+h1,h2,h3{
+    color:#1f3a5f;
+}
+
+/* Navigation */
+nav{
+display: flex;
+gap: 30px;
+justify-content: center;
+
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    
+}
+nav a:hover{
+    background-color: #2f5a8f;
+}
+/* About Part */
+.About{
+    background-color: white;
+     margin:20px;
+     padding: 15px;
+     border-radius: 8px;
+
+}
+
+/* Education Part */
+.Education{
+    background-color: white;
+    margin:20px;
+    padding: 15px;
+    border-radius:8px;
+}
+/* Table Part */
+table{
+    border-collapse: collapse;
+}
+thead{
+    background-color: #1f3a5f;
+    color:white;
+}
+th, td {
+  padding: 15px;
+}
+
+
+/* Interests Part */
+.Interests{
+    background-color: white;
+     margin:20px;
+     padding: 15px;
+     border-radius: 8px;
+}
+/* For Separating Hobbies and Goals */
+.Hobbies{
+display: flex;
+gap:30px;
+flex-wrap: wrap;
+}
+
+/* Contact Part */
+.Contact{
+    background-color: white;
+     margin:20px;
+     padding: 15px;
+     border-radius:8px;
+}
+/* Form */
+.input{
+    width:100%;
+    border-radius: 4px;
+    padding: 8px;
+    border: 1px solid #aaa;
+}
+/* Appearance Changes when clicked */
+input:focus, select:focus, textarea:focus {
+    background-color: #f0f8ff;
+    border: 1px solid blue;
+    outline: none;
+}
+/* For Select Option */
+#Program {
+    background-color:#EFEFEF;
+}
+#msg{
+    margin-top: 25px;
+}
+/* Button Part */
+button{
+    background-color: #1F3A5F;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    border: 0px;
+}
+button:hover{
+    background-color: #2f5a8f;
+}
+
+/* Footer */
+footer{
+    text-align: center;
+    background-color: #D9E2F3;
+    padding: 20px;
+}
