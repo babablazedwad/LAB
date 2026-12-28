@@ -1,0 +1,100 @@
+/*Initial Setup  */
+*{
+    box-sizing: border-box;
+}
+
+#head{
+    background-color: #1f3a5f;
+    color:white;
+    text-align: center;
+    padding: 30px 20px;
+    
+}
+#head h1{
+    color: white;
+}
+/* Setting up body */
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:0;
+    background-color: #EEF2F7;
+}
+
+h1,h2,h3{
+    color:#1f3a5f;
+}
+
+/* Navigation Area */
+nav{
+display: flex;
+gap: 30px;
+justify-content: center;
+
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    
+}
+nav a:hover{
+    background-color: #2f5a8f;   
+}
+/* Settinu up about part */
+#About{
+    margin: 20px;
+    padding: 15px;
+
+}
+/* Setting up header part of gallery */
+#Gallery h2{
+    margin: 20px;
+    padding: 15px;
+}
+/* Setting up gallery using css grid */
+.Gallery{
+    display:grid;
+    /* 3 column */
+    grid-template-columns: 1fr 1fr 1fr; 
+    gap:25px;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 8px;
+}
+/* Setting up each cities/article */
+.Gallery article{
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;   
+}
+/* Setting up images within article */
+.Gallery img{
+    width: 100%;
+    border-radius: 5px;
+}
+
+footer{
+    background-color: #2f5a8f;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Upto 768px width we setup the below */
+@media (max-width: 768px) {
+
+nav{
+display: flex;
+flex-direction: column;
+gap: 30px;
+justify-content: center;
+}
+
+.Gallery{
+    display:grid;
+    /* 1 column */
+    grid-template-columns: 1fr;
+    gap:25px;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 8px;
+}
+}
